@@ -12,4 +12,7 @@ har skapat ett "basic framework" för funktionen. har inte gjort några djupare 
 04/04/2019
 Har byggt upp grunden till ett inloggningssystem där användarnamnet och lösenordet antingen sparas i databasen eller kollar om lösenordet för användaren är korrekt (via två separata knappar). 
 Hade problem med inloggningssystemet med hashningen, som berodde på några småfel i sql koden.
-Nästa vecka ska jag setta in de sista byggstenarna i inloggningssystemet och börja på sidans huvudfunktioner(anonnserna).
+Nästa vecka ska jag sätta in de sista byggstenarna i inloggningssystemet och börja på sidans huvudfunktioner(anonnserna).
+
+11/04/2019
+Byggde klart inloggningssystemet. Ett av de stora problemen låg vid becrypt delen. hade tydligen skrivit liten bokstav istället för en stor 👎. Systemet kan behöva några småfix som dubbla lösenordsboxar vid skapandet av nya användare och hantering av fel som skumma lösenord och lika användarnamn. Sedan arbetade jag på systemet som displayar davertisments/posts. Display på första sidan fungerar någolunda, gick sedan vidare och började på profilsidan där man ska kunna skriva sina annonser. Nästa tillfälle ska jag fortsätta med profilsidan och annonsskrivnings sakerna.
