@@ -15,4 +15,8 @@ Hade problem med inloggningssystemet med hashningen, som berodde på några små
 Nästa vecka ska jag sätta in de sista byggstenarna i inloggningssystemet och börja på sidans huvudfunktioner(anonnserna).
 
 11/04/2019
-Byggde klart inloggningssystemet. Ett av de stora problemen låg vid becrypt delen. hade tydligen skrivit liten bokstav istället för en stor 👎. Systemet kan behöva några småfix som dubbla lösenordsboxar vid skapandet av nya användare och hantering av fel som skumma lösenord och lika användarnamn. Sedan arbetade jag på systemet som displayar davertisments/posts. Display på första sidan fungerar någolunda, gick sedan vidare och började på profilsidan där man ska kunna skriva sina annonser. Nästa tillfälle ska jag fortsätta med profilsidan och annonsskrivnings sakerna.
+Byggde klart inloggningssystemet. Ett av de stora problemen låg vid becrypt delen. Hade tydligen skrivit liten bokstav istället för en stor. Systemet kan behöva några småfix som dubbla lösenordsboxar vid skapandet av nya användare och hantering av fel som skumma lösenord och lika användarnamn. Sedan arbetade jag på systemet som displayar davertisments/posts. Display på första sidan fungerar någolunda, gick sedan vidare och började på profilsidan där man ska kunna skriva sina annonser. Nästa tillfälle ska jag fortsätta med profilsidan och annonsskrivnings sakerna.
+
+25/04/2019
+Arbetade på systemet som skapar och visar annonser. Hade problem med visningsdelen av det hela, men löste det genom att advända en ".each do" funktion med artiklar. Hade också lite problem ibörjan då jag i slutet av förra lektionen råkade skriva fel namn på en paramsvariabel och gjorde sönder inloggningssystemet. Nästa gång ska jag kolla på hur man laddar-upp/sparar/visar bilder. Behöver också implementera några typer av sektionsuppdelningar.
+
