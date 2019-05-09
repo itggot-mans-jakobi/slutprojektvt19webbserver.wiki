@@ -22,3 +22,6 @@ Arbetade på systemet som skapar och visar annonser. Hade problem med visningsde
 
 02/05/2019
 Arbetade på visningen av annonser på första sidan och profilsidan. Implementerade en sektionsuppdelning som i nuläget består av kategorierna alla, sälj och köp. De olika nyckelorden(köp/sälj) sparas med annonsen i databasen och all visar alla annonser. Det mesta gick på räls med enbart några små problem. Det största problemet var att under sorteringen av annonser på profilsidan gick sidan automatiskt in på en ny profil kallad "favicon.icon". Något som efter lite om och men löstes genom att ändra sättet som jag dirigerar om till profilsidan. Nästa gång ska jag jobba på min auctionsfunktion där användare ska kunna bjuda på en annons.
+
+09/05/2019
+Har dokumenterat och strukturerat dokumentet med YARDoc. Hade inga problem. Nästa lektion ska jag fortsätta att kommentera och strukturera men också komplettera på några punkter.
