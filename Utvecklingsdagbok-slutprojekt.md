@@ -25,3 +25,6 @@ Arbetade på visningen av annonser på första sidan och profilsidan. Implemente
 
 09/05/2019
 Har dokumenterat och strukturerat dokumentet med YARDoc. Hade inga problem. Nästa lektion ska jag fortsätta att kommentera och strukturera men också komplettera på några punkter.
+
+16/05/2019
+Idag har jag spenderat halva lektionen med att felsöka min sessions kod som ej fungerar. Visade sig att den fungerar i internet explorer men inte i google chrome. Vilket är konstigt. testar nu hemsidan i internet explorer. Fortasatte sedan att finputsa koden. La till en error sida som visar error koder. Nästa gång fortsätter jag nog med kompliteringslistan.
